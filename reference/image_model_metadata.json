@@ -1,0 +1,53 @@
+{
+  "MobileNetV2": {
+    "model_file": "/kaggle/working/SCD_Image_Research/SCD_Blood_Smear_MobileNetV2.keras",
+    "image_size": [
+      224,
+      224
+    ],
+    "color_mode": "RGB",
+    "pixel_input_range": [
+      0,
+      255
+    ],
+    "image_resize": "PIL ImageOps.pad, BILINEAR, black padding",
+    "normalization": "Already included in the saved model",
+    "threshold": 0.25,
+    "referral_margin": 0.07147974520921707,
+    "meaning": "Image-level positive-class score, not a diagnosis"
+  },
+  "EfficientNetB0": {
+    "model_file": "/kaggle/working/SCD_Image_Research/model_comparison/EfficientNetB0_best.keras",
+    "image_size": [
+      224,
+      224
+    ],
+    "color_mode": "RGB",
+    "pixel_input_range": [
+      0,
+      255
+    ],
+    "image_resize": "PIL ImageOps.pad, BILINEAR, black padding",
+    "normalization": "Already included in the saved model",
+    "threshold": 0.3,
+    "referral_margin": 0.06969372928142548,
+    "meaning": "Image-level positive-class score, not a diagnosis"
+  },
+  "MobileNetV3Small": {
+    "model_file": "/kaggle/working/SCD_Image_Research/model_comparison/MobileNetV3Small_best.keras",
+    "image_size": [
+      224,
+      224
+    ],
+    "color_mode": "RGB",
+    "pixel_input_range": [
+      0,
+      255
+    ],
+    "image_resize": "PIL ImageOps.pad, BILINEAR, black padding",
+    "normalization": "Already included in the saved model",
+    "threshold": 0.4,
+    "referral_margin": 0.12389835715293884,
+    "meaning": "Image-level positive-class score, not a diagnosis"
+  }
+}

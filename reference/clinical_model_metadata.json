@@ -1,0 +1,46 @@
+{
+  "research_only": true,
+  "training_csv_sha256": "a1a5686a5a9ad7f0b509e3739e73def680b27e7e867464d7f22040ecf06ca32b",
+  "random_seed": 42,
+  "original_test_size": 225,
+  "extended_training_invalid_HbS_row_excluded": true,
+  "original_12_model_results_not_overwritten": true,
+  "versions": {
+    "python": "3.13.15",
+    "sklearn": "1.6.1",
+    "imblearn": "0.14.2"
+  },
+  "screening_features": [
+    "Age_Months",
+    "Father_SCT",
+    "Mother_SCT",
+    "Family_History_SCD",
+    "Fatigue",
+    "Jaundice",
+    "Swelling_Hands_Feet",
+    "Frequent_Infections",
+    "Pain_Crises_Ever",
+    "Hemoglobin_g_dL"
+  ],
+  "extended_features": [
+    "Age_Months",
+    "Father_SCT",
+    "Mother_SCT",
+    "Family_History_SCD",
+    "Fatigue",
+    "Jaundice",
+    "Swelling_Hands_Feet",
+    "Frequent_Infections",
+    "Pain_Crises_Ever",
+    "Hemoglobin_g_dL",
+    "Hb_Electrophoresis_HbS_Percentage"
+  ],
+  "candidate_pipelines": {
+    "Screening/SMOTE": "scd_screening_rf_smote_sensitivity_RESEARCH_ONLY.joblib",
+    "Screening/SMOTENC": "scd_screening_rf_smotenc_sensitivity_RESEARCH_ONLY.joblib",
+    "Screening/Weighted": "scd_screening_rf_weighted_sensitivity_RESEARCH_ONLY.joblib",
+    "Extended/SMOTE": "scd_extended_rf_smote_sensitivity_RESEARCH_ONLY.joblib",
+    "Extended/SMOTENC": "scd_extended_rf_smotenc_sensitivity_RESEARCH_ONLY.joblib",
+    "Extended/Weighted": "scd_extended_rf_weighted_sensitivity_RESEARCH_ONLY.joblib"
+  }
+}

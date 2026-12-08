@@ -1,0 +1,10 @@
+{
+  "selected_model_by_validation": "EfficientNetB0",
+  "validation_selection_rule": "highest F1, recall as tie-breaker",
+  "classification_threshold": 0.3,
+  "review_fraction_design": 0.1,
+  "review_margin_from_validation": 0.06969372928142548,
+  "model_file": "/kaggle/working/SCD_Image_Research/model_comparison/EfficientNetB0_best.keras",
+  "external_validation": false,
+  "caution": "This is an exploratory extension because the existing test partition was already evaluated in the MobileNetV2 experiment."
+}
